@@ -55,6 +55,8 @@ import Tooltip from './components/Tooltip/Tooltip';
 import { defineCustomElements } from '@scania/tegel-react';
 import { createRoot } from 'react-dom/client';
 import Slider from './components/Slider/Slider';
+import SidePanelDialog from './pages/SidePanelPage/SidePanelDialog';
+import SidePanelAside from './pages/SidePanelPage/SidePanelAside';
 
 const mainRoutes: RouteObject[] = [
   {
@@ -93,6 +95,8 @@ const mainRoutes: RouteObject[] = [
           { path: 'popover-menu', element: <PopoverMenu /> },
           { path: 'radio-button', element: <RadioButton /> },
           { path: 'slider', element: <Slider /> },
+          { path: 'side-panel/dialog', element: <SidePanelDialog /> },
+          { path: 'side-panel/aside', element: <SidePanelAside /> },
           { path: 'spinner', element: <Spinner /> },
           { path: 'stepper', element: <StepperExample /> },
           { path: 'tag', element: <Tag /> },
