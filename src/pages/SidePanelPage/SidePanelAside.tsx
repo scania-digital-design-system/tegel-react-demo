@@ -22,8 +22,8 @@ const SidePanelAside = () => {
       <TdsSidePanel
         ref={sidePanelRef}
         dialog={false}
-        top={userContext?.isBannerOpen ? '148' : '64'}
-        bottom={'586'}
+        top={userContext?.isBannerOpen ? 148 : 64}
+        bottom={586}
         header="Aside side panel"
         subheader="Page context"
       >
