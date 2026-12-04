@@ -4,6 +4,7 @@ import ExpandTable from "../../components/Table/ExpandTable";
 import PaginationTable from "../../components/Table/PaginationTable";
 import SortableTable from "../../components/Table/SortableTable";
 import FilterTable from "../../components/Table/FilterTable";
+import FilterColumnsTable from "../../components/Table/FilterColumnsTable";
 import ZebraTable from "../../components/Table/ZebraTable";
 const TablePage = () => {
 	return (
@@ -33,6 +34,12 @@ const TablePage = () => {
 				<h2 className="tds-headline-02 tds-u-pb1 tds-u-pt3">Filter Table</h2>
 				<p>This Table can be filtered.</p>
 				<FilterTable />
+			</section>
+
+			<section aria-label="filter columns" style={{ height: "auto" }}>
+				<h2 className="tds-headline-02 tds-u-pb1 tds-u-pt3">Filter Columns (Inline Menu)</h2>
+				<p>This Table can be filtered by column and sorted.</p>
+				<FilterColumnsTable />
 			</section>
 
 			<section aria-label="expandable" style={{ height: "auto" }}>
