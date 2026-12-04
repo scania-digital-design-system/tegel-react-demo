@@ -2,9 +2,9 @@ import { TdsSlider } from '@scania/tegel-react';
 import { useState } from 'react';
 
 const Slider = () => {
-  const [showTooltipSimple, setShowTootipSimple] = useState<boolean>(false);
-  const [showTooltipControls, setShowTootipControls] = useState<boolean>(false);
   const [value, setValue] = useState<string>('10');
+  const [leftValue, setLeftValue] = useState<string>('30');
+  const [rightValue, setRightValue] = useState<string>('70');
 
   return (
     <div style={{ display: 'flex', flexDirection: 'column', gap: '20px' }}>
@@ -24,13 +24,7 @@ const Slider = () => {
 
       <div id="simple-slider-tooltip">
         <h3>Simple Slider with tooltip on hover</h3>
-        <TdsSlider
-          min="0"
-          max="100"
-          tooltip={showTooltipSimple}
-          onMouseEnter={() => setShowTootipSimple(true)}
-          onMouseLeave={() => setShowTootipSimple(false)}
-        ></TdsSlider>
+        <TdsSlider min="0" max="100" tooltipMode="hover"></TdsSlider>
       </div>
 
       <div id="controls-slider">
@@ -38,13 +32,9 @@ const Slider = () => {
         <TdsSlider
           min="0"
           max="100"
-          onTdsInput={() => {
-            setShowTootipControls(true);
-          }}
           showTickNumbers
           ticks="4"
-          tooltip={showTooltipControls}
-          onMouseLeave={() => setShowTootipControls(false)}
+          tooltipMode="press"
           controls
         ></TdsSlider>
       </div>
@@ -75,6 +65,42 @@ const Slider = () => {
           controls
           disabled
         ></TdsSlider>
+      </div>
+
+      <div id="reverse-slider">
+        <h3>Reverse Slider</h3>
+        <TdsSlider
+          type="reverse"
+          min="0"
+          max="100"
+          value="85"
+          showTickNumbers
+          ticks="9"
+          controls
+        ></TdsSlider>
+      </div>
+
+      <div id="range-slider">
+        <h3>Range Slider</h3>
+        <TdsSlider
+          type="range"
+          min="0"
+          max="100"
+          leftValue={leftValue}
+          rightValue={rightValue}
+          onTdsInput={(event) => {
+            setLeftValue(event.detail.value);
+            if (event.detail.rightValue) setRightValue(event.detail.rightValue);
+          }}
+          showTickNumbers
+          ticks="9"
+          tooltipMode="hover"
+          input
+        ></TdsSlider>
+        <p>
+          Note: This slider has left value {leftValue} and right value {rightValue}. Drag the thumb
+          to see the value change.
+        </p>
       </div>
     </div>
   );
