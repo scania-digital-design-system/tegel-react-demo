@@ -28,6 +28,9 @@ main {
   flex-direction: column;
   flex: 1;
   z-index: 1;
+  &:has(tds-side-panel) {
+    z-index: 4;
+  }
 }
 
 .content-container {
