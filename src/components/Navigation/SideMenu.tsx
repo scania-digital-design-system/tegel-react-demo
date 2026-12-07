@@ -129,6 +129,12 @@ const SideMenu = ({ style, className, pathname, toggleMobileNav, sideMenuRef }: 
             <TdsSideMenuDropdownListItem selected={pathname.includes('/slider')}>
               <Link to="/web-components/slider">Slider</Link>
             </TdsSideMenuDropdownListItem>
+            <TdsSideMenuDropdownListItem selected={pathname.includes('/side-panel/aside')}>
+              <Link to="/web-components/side-panel/aside">Side Panel: Aside</Link>
+            </TdsSideMenuDropdownListItem>
+            <TdsSideMenuDropdownListItem selected={pathname.includes('/side-panel/dialog')}>
+              <Link to="/web-components/side-panel/dialog">Side Panel: Dialog</Link>
+            </TdsSideMenuDropdownListItem>
             <TdsSideMenuDropdownListItem selected={pathname.includes('/spinner')}>
               <Link to="/web-components/spinner">Spinner</Link>
             </TdsSideMenuDropdownListItem>

@@ -21,11 +21,11 @@ importers:
         specifier: ^32.3.9
         version: 32.3.9
       '@scania/tegel':
-        specifier: 1.68.1
-        version: 1.68.1
+        specifier: 1.68.1-side-panel-beta.2
+        version: 1.68.1-side-panel-beta.2
       '@scania/tegel-react':
-        specifier: 1.68.1
-        version: 1.68.1(@stencil/core@4.45.6)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.68.1-side-panel-beta.2
+        version: 1.68.1-side-panel-beta.2(@stencil/core@4.45.6)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@scania/tegel-styles':
         specifier: 1.0.1
         version: 1.0.1
@@ -560,14 +560,14 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@scania/tegel-react@1.68.1':
-    resolution: {integrity: sha512-ZJi8DF2S0LMphbXUcJP8Atsv7A6h3s7t38rWYoHRWMFH/IeSs6L66nF7EkOSzcnyOpKsoCvIkiq2WI3dR0ZvcA==}
+  '@scania/tegel-react@1.68.1-side-panel-beta.2':
+    resolution: {integrity: sha512-VPrJGbCrKLe0DSJz4+WpebQsymMpzkbddPTe5kt6vWgp4orsEDxekBfqnqvnbtEsfT4GrL3YYAh3ldg8Z2nPoQ==}
 
   '@scania/tegel-styles@1.0.1':
     resolution: {integrity: sha512-aQfF+CnrdgtuU8WLClPjw8xmIxFZDbs6dMNsgO+La2wzDjhbTHKT3RE8gjJ7F9zWOo4jHOTVm4kgnt4kn3ssYA==}
 
-  '@scania/tegel@1.68.1':
-    resolution: {integrity: sha512-rzk5n9ZEzS+QwpgmPwgAxIPH0pxWHMMbon2mpW6LnM1KYTuJuVROB0oBjUhtHkNYiMF7v2H/C5SBPzsy8mRbxA==}
+  '@scania/tegel@1.68.1-side-panel-beta.2':
+    resolution: {integrity: sha512-8WJg2XQasrLzPmrppbwRcXFBN/OZ3FDfK5WFckGGQI7fzYlxAVv+HxRxKEqC3TrpTH+sizegqKY9qetVw2R8oA==}
     hasBin: true
 
   '@stencil/core@4.45.6':
@@ -1780,10 +1780,10 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.44.0':
     optional: true
 
-  '@scania/tegel-react@1.68.1(@stencil/core@4.45.6)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@scania/tegel-react@1.68.1-side-panel-beta.2(@stencil/core@4.45.6)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
       '@lit/react': 1.0.8(@types/react@19.3.0)
-      '@scania/tegel': 1.68.1
+      '@scania/tegel': 1.68.1-side-panel-beta.2
       '@stencil/react-output-target': 1.8.0(@stencil/core@4.45.6)(@types/react@19.3.0)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
     transitivePeerDependencies:
       - '@stencil/core'
@@ -1796,7 +1796,7 @@ snapshots:
       glob: 8.1.0
       postcss: 8.5.28
 
-  '@scania/tegel@1.68.1':
+  '@scania/tegel@1.68.1-side-panel-beta.2':
     dependencies:
       '@popperjs/core': 2.11.8
       '@stencil/core': 4.45.6
